@@ -1,0 +1,2 @@
+8b5cfb89446862dfeaee0ea28f1b0f274fab8a85eda2d0fb71f9301da243093d  NEXORA-Setup.exe
+baa43e2465c626c1a9b7eb10a59dc1ce8619643ece3cc2163a8fffdbb3a9f847  NEXORA-Globe-Portable.zip
